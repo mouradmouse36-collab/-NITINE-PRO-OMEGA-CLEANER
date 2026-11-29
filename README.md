@@ -1,2 +1,14 @@
-# -NITINE-PRO-OMEGA-CLEANER
-All-in-One Windows 7 Optimization, Cleaning &amp; USB Security Suite (12 Built-in Tools + C# Source Code). منظومة متكاملة لتسريع وتنظيف وحماية ويندوز 7 مع الكود المصدري.
+# NITINE PRO OMEGA SUITE v16
+
+منظومة برمجية متكاملة لتسريع وتنظيف وحماية نظام ويندوز 7 (Windows 7)، متوفرة بنسخة جاهزة للمستخدمين ونسخة مفتوحة المصدر للمطورين بلغة C#.
+
+🌐 **الموقع الرسمي للتحميل والمعاينة (Official Website):**  
+👉 **[https://netlify.app](https://netlify.app)**
+
+---
+
+### ✨ المميزات الرئيسية (Key Features):
+- **12 أداة مدمجة (12 Built-in Tools):** لصيانة النظام، تنظيف الريجستري، وحذف الملفات المستعصية.
+- **حماية الفلاشات (USB Security):** حماية منافذ USB من البرمجيات الخبيثة.
+- **دعم ثنائي اللغة (Bilingual UI):** واجهة عربية وإنجليزية كاملة بدون الحاجة للتثبيت.
+- **نسخة المطورين (Developer Edition):** تتضمن الكود المصدري الكامل بلغة **C#** وملفات التجميع الفوري.
