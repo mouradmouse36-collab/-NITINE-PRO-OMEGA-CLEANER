@@ -1,0 +1,20 @@
+[Version]
+Signature="$WINDOWS NT$"
+
+[DefaultInstall]
+CopyFiles=ProgramFilesCopy
+AddReg=AddRegistryEntries
+
+[DestinationDirs]
+ProgramFilesCopy=16422,NitinePro
+
+[ProgramFilesCopy]
+NitinePro.exe
+NitineEngine.dll
+config.ini
+rules.xml
+
+[AddRegistryEntries]
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\NitinePro","DisplayName",0,"NITINE PRO Omega Suite v6.0"
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\NitinePro","Publisher",0,"NITINE Software"
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\NitinePro","DisplayVersion",0,"6.0.0"

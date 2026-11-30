@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NitineRules>
+  <CleanTargets>
+    <Folder name="User Temp">%TEMP%</Folder>
+    <Folder name="Windows Temp">C:\Windows\Temp</Folder>
+    <Folder name="Windows Prefetch">C:\Windows\Prefetch</Folder>
+    <Folder name="Recent Docs">%APPDATA%\Microsoft\Windows\Recent</Folder>
+    <Folder name="SoftwareDistribution Download">C:\Windows\SoftwareDistribution\Download</Folder>
+  </CleanTargets>
+
+  <ProtectedApps>
+    <!-- برامج أساسية محمية بالكامل -->
+    <App lock="true" warning="red">Microsoft .NET Framework</App>
+    <App lock="true" warning="red">Microsoft Visual C++</App>
+    <App lock="true" warning="red">Realtek High Definition Audio</App>
+    <App lock="true" warning="red">NVIDIA Graphics Driver</App>
+    <App lock="true" warning="red">Intel Graphics Driver</App>
+    <App lock="true" warning="red">AMD Chipset Software</App>
+
+    <!-- استثناءات مسموح بإيقافها خاصة لمستخدمي ويندوز 7 -->
+    <App lock="false" warning="yellow" allowStop="true">Windows Defender</App>
+    <App lock="false" warning="yellow" allowStop="true">Windows Update</App>
+  </ProtectedApps>
+
+  <ProtectedServices>
+    <!-- خدمات نظام حساسة: تحذير أحمر + منع الإيقاف تماماً -->
+    <Service name="RpcSs" displayName="Remote Procedure Call (RPC)" lock="true" warning="red" />
+    <Service name="DcomLaunch" displayName="DCOM Server Process Launcher" lock="true" warning="red" />
+    <Service name="PlugPlay" displayName="Plug and Play" lock="true" warning="red" />
+    <Service name="EventLog" displayName="Windows Event Log" lock="true" warning="red" />
+    <Service name="BFE" displayName="Base Filtering Engine" lock="true" warning="red" />
+    <Service name="MpsSvc" displayName="Windows Firewall" lock="true" warning="red" />
+    <Service name="Dhcp" displayName="DHCP Client" lock="true" warning="red" />
+    <Service name="Dnscache" displayName="DNS Client" lock="true" warning="red" />
+    <Service name="AudioSrv" displayName="Windows Audio" lock="true" warning="red" />
+
+    <!-- خدمات مسموح بإيقافها (ويندوز 7) -->
+    <Service name="WinDefend" displayName="Windows Defender Service" lock="false" allowStop="true" />
+    <Service name="wuauserv" displayName="Windows Update" lock="false" allowStop="true" />
+  </ProtectedServices>
+</NitineRules>
